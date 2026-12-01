@@ -1,4 +1,4 @@
-﻿# Rotax1 - Plataforma de Entregas Ãšltima Milha
+# Rotax1 - Plataforma de Entregas Última Milha
 
 <div align="center">
 
@@ -16,35 +16,35 @@
 
 ---
 
-## VisÃ£o Geral
+## Visão Geral
 
-**Rotax1** Ã© uma plataforma de entregas Ãºltima milha que conecta clientes, entregadores e transportadoras em um ecossistema integrado. O diferencial Ã© a especializaÃ§Ã£o em nichos verticais com requisitos especÃ­ficos de manuseio e entrega.
+**Rotax1** é uma plataforma de entregas última milha que conecta clientes, entregadores e transportadoras em um ecossistema integrado. O diferencial é a especialização em nichos verticais com requisitos específicos de manuseio e entrega.
 
-### Nicho Inicial: Medicamentos VeterinÃ¡rios
+### Nicho Inicial: Medicamentos Veterinários
 
-O mercado pet brasileiro representa **R$ 52 bilhÃµes** com crescimento de 14% ao ano. ClÃ­nicas veterinÃ¡rias e pet shops enfrentam desafios Ãºnicos:
+O mercado pet brasileiro representa **R$ 52 bilhões** com crescimento de 14% ao ano. Clínicas veterinárias e pet shops enfrentam desafios únicos:
 
 - Medicamentos que requerem temperatura controlada
-- UrgÃªncia em entregas de emergÃªncia
+- Urgência em entregas de emergência
 - Necessidade de rastreamento em tempo real
-- Conformidade com regulamentaÃ§Ãµes sanitÃ¡rias
+- Conformidade com regulamentações sanitárias
 
 ### Problema Resolvido
 
-1. **Para Clientes**: Dificuldade em obter entregas rÃ¡pidas e confiÃ¡veis para produtos veterinÃ¡rios
+1. **Para Clientes**: Dificuldade em obter entregas rápidas e confiáveis para produtos veterinários
 2. **Para Entregadores**: Falta de plataformas especializadas com demanda constante
-3. **Para Transportadoras**: AusÃªncia de sistema integrado para receber demandas excedentes
+3. **Para Transportadoras**: Ausência de sistema integrado para receber demandas excedentes
 
 ---
 
 ## Arquitetura
 
-### Stack TecnolÃ³gico
+### Stack Tecnológico
 
 | Camada | Tecnologia |
 |--------|------------|
 | **Backend** | Node.js + Fastify + TypeScript |
-| **Banco de Dados** | PostgreSQL + PostGIS (geolocalizaÃ§Ã£o) |
+| **Banco de Dados** | PostgreSQL + PostGIS (geolocalização) |
 | **ORM** | Prisma |
 | **Cache/Real-time** | Redis + Socket.IO |
 | **Mobile** | React Native (Expo) |
@@ -57,20 +57,20 @@ O mercado pet brasileiro representa **R$ 52 bilhÃµes** com crescimento de 14% 
 
 ```
 rotax1/
-â”œâ”€â”€ apps/
-â”‚   â”œâ”€â”€ api/                 # API REST (Fastify)
-â”‚   â”‚   â””â”€â”€ src/
-â”‚   â”‚       â”œâ”€â”€ common/      # Config, errors, middlewares
-â”‚   â”‚       â””â”€â”€ modules/     # MÃ³dulos de feature (auth, orders, etc.)
-â”‚   â”œâ”€â”€ mobile/              # App React Native (Cliente + Entregador)
-â”‚   â”œâ”€â”€ web/                 # Portal do Cliente (Next.js)
-â”‚   â””â”€â”€ admin/               # Painel Administrativo (Next.js)
-â”œâ”€â”€ packages/
-â”‚   â”œâ”€â”€ database/            # Prisma schema e migraÃ§Ãµes
-â”‚   â”œâ”€â”€ shared/              # Tipos e validaÃ§Ãµes compartilhados
-â”‚   â””â”€â”€ ui/                  # Componentes UI compartilhados
-â””â”€â”€ infrastructure/
-    â””â”€â”€ docker/              # Docker Compose para dev local
+├── apps/
+│   ├── api/                 # API REST (Fastify)
+│   │   └── src/
+│   │       ├── common/      # Config, errors, middlewares
+│   │       └── modules/     # Módulos de feature (auth, orders, etc.)
+│   ├── mobile/              # App React Native (Cliente + Entregador)
+│   ├── web/                 # Portal do Cliente (Next.js)
+│   └── admin/               # Painel Administrativo (Next.js)
+├── packages/
+│   ├── database/            # Prisma schema e migrações
+│   ├── shared/              # Tipos e validações compartilhados
+│   └── ui/                  # Componentes UI compartilhados
+└── infrastructure/
+    └── docker/              # Docker Compose para dev local
 ```
 
 ---
@@ -78,36 +78,36 @@ rotax1/
 ## Funcionalidades Principais
 
 ### Para Clientes
-- Cadastro e autenticaÃ§Ã£o via email/telefone
-- SolicitaÃ§Ã£o de entregas com mÃºltiplos endereÃ§os
-- CÃ¡lculo de preÃ§o em tempo real baseado em distÃ¢ncia
-- Pagamento via Pix (integraÃ§Ã£o Mercado Pago)
+- Cadastro e autenticação via email/telefone
+- Solicitação de entregas com múltiplos endereços
+- Cálculo de preço em tempo real baseado em distância
+- Pagamento via Pix (integração Mercado Pago)
 - Rastreamento em tempo real do entregador
-- HistÃ³rico de pedidos e avaliaÃ§Ãµes
-- NotificaÃ§Ãµes push de status
+- Histórico de pedidos e avaliações
+- Notificações push de status
 
 ### Para Entregadores
-- Cadastro com validaÃ§Ã£o de documentos (CNH, veÃ­culo)
-- VisualizaÃ§Ã£o de pedidos disponÃ­veis na regiÃ£o
-- Aceite/rejeiÃ§Ã£o de corridas
-- NavegaÃ§Ã£o integrada (Google Maps)
-- ComprovaÃ§Ã£o de entrega com foto
+- Cadastro com validação de documentos (CNH, veículo)
+- Visualização de pedidos disponíveis na região
+- Aceite/rejeição de corridas
+- Navegação integrada (Google Maps)
+- Comprovação de entrega com foto
 - Dashboard de ganhos
 - Toggle online/offline
 
 ### Para Administradores
-- GestÃ£o de usuÃ¡rios (clientes, entregadores, transportadoras)
-- AprovaÃ§Ã£o de cadastros de entregadores
+- Gestão de usuários (clientes, entregadores, transportadoras)
+- Aprovação de cadastros de entregadores
 - Monitoramento de pedidos em tempo real
-- RelatÃ³rios financeiros e operacionais
-- ConfiguraÃ§Ã£o de taxas e comissÃµes
-- GestÃ£o de regiÃµes de atendimento
+- Relatórios financeiros e operacionais
+- Configuração de taxas e comissões
+- Gestão de regiões de atendimento
 
 ---
 
 ## Como Rodar o Projeto
 
-### PrÃ©-requisitos
+### Pré-requisitos
 
 - Node.js 20+
 - pnpm 8+
@@ -116,14 +116,14 @@ rotax1/
 ### Setup
 
 ```bash
-# Clone o repositÃ³rio
-git clone git@github.com:inematds/RotaX1.git
+# Clone o repositório
+git clone git@github.com:linnoff88-dev/RotaX1.git
 cd RotaX1
 
-# Instale as dependÃªncias
+# Instale as dependências
 pnpm install
 
-# Configure as variÃ¡veis de ambiente
+# Configure as variáveis de ambiente
 cp .env.example .env
 
 # Inicie o banco de dados local
@@ -134,7 +134,7 @@ cd ../..
 # Gere o cliente Prisma
 pnpm db:generate
 
-# Rode as migraÃ§Ãµes
+# Rode as migrações
 pnpm db:migrate
 
 # Popule o banco com dados de teste
@@ -144,22 +144,22 @@ pnpm db:seed
 pnpm dev
 ```
 
-### Comandos DisponÃ­veis
+### Comandos Disponíveis
 
-| Comando | DescriÃ§Ã£o |
+| Comando | Descrição |
 |---------|-----------|
 | `pnpm dev` | Inicia todos os apps em modo desenvolvimento |
 | `pnpm build` | Compila todos os pacotes |
 | `pnpm lint` | Executa o linter em todos os pacotes |
 | `pnpm test` | Roda os testes |
 | `pnpm db:generate` | Gera o cliente Prisma |
-| `pnpm db:migrate` | Executa migraÃ§Ãµes do banco |
+| `pnpm db:migrate` | Executa migrações do banco |
 | `pnpm db:seed` | Popula o banco com dados de teste |
 | `pnpm db:studio` | Abre o Prisma Studio |
 
 ---
 
-## VariÃ¡veis de Ambiente
+## Variáveis de Ambiente
 
 ```bash
 # Database (Supabase ou PostgreSQL local)
@@ -189,57 +189,57 @@ FIREBASE_CLIENT_EMAIL="seu-email"
 
 ## API Endpoints
 
-### AutenticaÃ§Ã£o
+### Autenticação
 
-| MÃ©todo | Endpoint | DescriÃ§Ã£o |
+| Método | Endpoint | Descrição |
 |--------|----------|-----------|
-| POST | `/auth/register` | Cadastro de novo usuÃ¡rio |
+| POST | `/auth/register` | Cadastro de novo usuário |
 | POST | `/auth/login` | Login (retorna JWT) |
 | POST | `/auth/refresh` | Renova access token |
-| GET | `/auth/me` | Dados do usuÃ¡rio autenticado |
+| GET | `/auth/me` | Dados do usuário autenticado |
 
 ### Clientes
 
-| MÃ©todo | Endpoint | DescriÃ§Ã£o |
+| Método | Endpoint | Descrição |
 |--------|----------|-----------|
 | GET | `/clients/profile` | Perfil do cliente |
 | PATCH | `/clients/profile` | Atualiza perfil |
 | POST | `/clients/profile/photo` | Upload foto de perfil |
-| GET | `/clients/addresses` | Lista endereÃ§os |
-| POST | `/clients/addresses` | Adiciona endereÃ§o |
-| PATCH | `/clients/addresses/:id` | Atualiza endereÃ§o |
-| DELETE | `/clients/addresses/:id` | Remove endereÃ§o |
+| GET | `/clients/addresses` | Lista endereços |
+| POST | `/clients/addresses` | Adiciona endereço |
+| PATCH | `/clients/addresses/:id` | Atualiza endereço |
+| DELETE | `/clients/addresses/:id` | Remove endereço |
 
-### FarmÃ¡cias
+### Farmácias
 
-| MÃ©todo | Endpoint | DescriÃ§Ã£o |
+| Método | Endpoint | Descrição |
 |--------|----------|-----------|
-| GET | `/pharmacies` | Busca farmÃ¡cias |
-| GET | `/pharmacies/:id` | Detalhes da farmÃ¡cia |
-| GET | `/pharmacies/nearby` | FarmÃ¡cias prÃ³ximas |
+| GET | `/pharmacies` | Busca farmácias |
+| GET | `/pharmacies/:id` | Detalhes da farmácia |
+| GET | `/pharmacies/nearby` | Farmácias próximas |
 
 ### Pedidos (Cliente)
 
-| MÃ©todo | Endpoint | DescriÃ§Ã£o |
+| Método | Endpoint | Descrição |
 |--------|----------|-----------|
-| POST | `/orders/calculate-price` | Calcula preÃ§o |
+| POST | `/orders/calculate-price` | Calcula preço |
 | POST | `/orders` | Cria pedido |
 | GET | `/orders/:id` | Detalhes do pedido |
 | GET | `/orders/:id/track` | Rastrear pedido |
-| GET | `/orders/history` | HistÃ³rico de pedidos |
+| GET | `/orders/history` | Histórico de pedidos |
 | POST | `/orders/:id/cancel` | Cancela pedido |
 | POST | `/orders/:id/rate` | Avalia pedido |
 
 ### Motoristas
 
-| MÃ©todo | Endpoint | DescriÃ§Ã£o |
+| Método | Endpoint | Descrição |
 |--------|----------|-----------|
 | GET | `/drivers/profile` | Perfil do motorista |
 | PATCH | `/drivers/profile` | Atualiza perfil |
 | POST | `/drivers/documents` | Upload documento |
 | POST | `/drivers/availability` | Toggle online/offline |
-| POST | `/drivers/location` | Atualiza localizaÃ§Ã£o |
-| GET | `/drivers/orders/available` | Pedidos disponÃ­veis |
+| POST | `/drivers/location` | Atualiza localização |
+| GET | `/drivers/orders/available` | Pedidos disponíveis |
 | POST | `/drivers/orders/accept` | Aceita pedido |
 | GET | `/drivers/orders/current` | Pedido atual |
 | POST | `/drivers/orders/:id/pickup` | Confirma coleta |
@@ -248,26 +248,26 @@ FIREBASE_CLIENT_EMAIL="seu-email"
 
 ### Admin
 
-| MÃ©todo | Endpoint | DescriÃ§Ã£o |
+| Método | Endpoint | Descrição |
 |--------|----------|-----------|
 | GET | `/admin/dashboard` | Dashboard KPIs |
-| GET | `/admin/users` | Lista usuÃ¡rios |
+| GET | `/admin/users` | Lista usuários |
 | PATCH | `/admin/users/:id/status` | Bloqueia/desbloqueia |
 | GET | `/admin/drivers/pending` | Motoristas pendentes |
 | POST | `/admin/drivers/:id/approve` | Aprova/rejeita motorista |
 | GET | `/admin/orders` | Lista pedidos |
 | POST | `/admin/orders/:id/cancel` | Cancela pedido |
 | POST | `/admin/orders/:id/reassign` | Reatribui motorista |
-| GET | `/admin/financial/report` | RelatÃ³rio financeiro |
+| GET | `/admin/financial/report` | Relatório financeiro |
 | GET | `/admin/financial/payouts` | Lista repasses |
 | POST | `/admin/financial/payouts/process` | Processa repasses |
 
 ### Health Check
 
-| MÃ©todo | Endpoint | DescriÃ§Ã£o |
+| Método | Endpoint | Descrição |
 |--------|----------|-----------|
 | GET | `/health` | Status da API |
-| GET | `/docs` | DocumentaÃ§Ã£o Swagger |
+| GET | `/docs` | Documentação Swagger |
 
 ---
 
@@ -276,102 +276,102 @@ FIREBASE_CLIENT_EMAIL="seu-email"
 ### Entidades Principais
 
 ```
-User (usuÃ¡rio base)
-â”œâ”€â”€ Client (cliente - solicita entregas)
-â”œâ”€â”€ Driver (entregador - realiza entregas)
-â”œâ”€â”€ Carrier (transportadora - recebe demanda excedente)
-â””â”€â”€ Admin (administrador)
+User (usuário base)
+├── Client (cliente - solicita entregas)
+├── Driver (entregador - realiza entregas)
+├── Carrier (transportadora - recebe demanda excedente)
+└── Admin (administrador)
 
 Order (pedido)
-â”œâ”€â”€ pickup_address (endereÃ§o de coleta)
-â”œâ”€â”€ delivery_address (endereÃ§o de entrega)
-â”œâ”€â”€ status (PENDING_PAYMENT â†’ DELIVERED)
-â”œâ”€â”€ Payment (pagamento via Pix)
-â””â”€â”€ Rating (avaliaÃ§Ã£o pÃ³s-entrega)
+├── pickup_address (endereço de coleta)
+├── delivery_address (endereço de entrega)
+├── status (PENDING_PAYMENT → DELIVERED)
+├── Payment (pagamento via Pix)
+└── Rating (avaliação pós-entrega)
 
-Address (endereÃ§os salvos do cliente)
+Address (endereços salvos do cliente)
 ```
 
 ---
 
-## Modelo de NegÃ³cio
+## Modelo de Negócio
 
 ### Comissionamento
 
-| Tipo de Entrega | ComissÃ£o Plataforma | Ganho Entregador |
+| Tipo de Entrega | Comissão Plataforma | Ganho Entregador |
 |-----------------|---------------------|------------------|
 | Standard | 20% | 80% |
 | Express | 20% | 80% |
 
-### PrecificaÃ§Ã£o Base
+### Precificação Base
 
 - **Tarifa base**: R$ 5,00
 - **Por km**: R$ 2,00
 - **Multiplicador Express**: 1.5x
-- **Taxa mÃ­nima**: R$ 8,00
+- **Taxa mínima**: R$ 8,00
 
 ---
 
-## DocumentaÃ§Ã£o TÃ©cnica
+## Documentação Técnica
 
-| Documento | LocalizaÃ§Ã£o |
+| Documento | Localização |
 |-----------|-------------|
 | PRD (Requisitos) | `docs/prd.md` |
 | Arquitetura | `docs/architecture.md` |
 | Coding Standards | `docs/architecture/coding-standards.md` |
 | Tech Stack | `docs/architecture/tech-stack.md` |
-| Stories (Ã‰picos) | `docs/prd/epic-*.md` |
+| Stories (Épicos) | `docs/prd/epic-*.md` |
 | Stories (Detalhadas) | `docs/stories/story-*.md` |
 
 ---
 
 ## Roadmap
 
-### Fase 1: MVP (Backend Completo âœ…)
+### Fase 1: MVP (Backend Completo ✅)
 - [x] Infraestrutura base (monorepo, DB, auth)
-- [x] API Cliente (perfil, endereÃ§os, pedidos, pagamento, tracking)
+- [x] API Cliente (perfil, endereços, pedidos, pagamento, tracking)
 - [x] API Entregador (cadastro, aceite, coleta, entrega, ganhos)
-- [x] API Admin (dashboard, usuÃ¡rios, pedidos, financeiro)
+- [x] API Admin (dashboard, usuários, pedidos, financeiro)
 - [ ] Frontend Mobile (React Native)
 - [ ] Frontend Web Admin (Next.js)
 
-### Fase 2: ExpansÃ£o
-- [ ] MÃ³dulo de transportadoras (Epic 5 - stories prontas)
-- [ ] IntegraÃ§Ã£o Mercado Pago (Pix real)
+### Fase 2: Expansão
+- [ ] Módulo de transportadoras (Epic 5 - stories prontas)
+- [ ] Integração Mercado Pago (Pix real)
 - [ ] Push notifications (Firebase)
 - [ ] App iOS/Android nas lojas
 
 ### Fase 3: Escala
-- [ ] ExpansÃ£o para outros nichos (congelados)
-- [ ] API aberta para integraÃ§Ãµes
+- [ ] Expansão para outros nichos (congelados)
+- [ ] API aberta para integrações
 - [ ] Programa de fidelidade
 
 ---
 
-## ContribuiÃ§Ã£o
+## Contribuição
 
-Este Ã© um projeto privado. Para contribuir:
+Este é um projeto privado. Para contribuir:
 
-1. FaÃ§a um fork do repositÃ³rio
+1. Faça um fork do repositório
 2. Crie uma branch para sua feature (`git checkout -b feature/nova-feature`)
-3. Commit suas mudanÃ§as (`git commit -m 'feat: Adiciona nova feature'`)
+3. Commit suas mudanças (`git commit -m 'feat: Adiciona nova feature'`)
 4. Push para a branch (`git push origin feature/nova-feature`)
 5. Abra um Pull Request
 
-### ConvenÃ§Ãµes de Commit
+### Convenções de Commit
 
 Usamos [Conventional Commits](https://www.conventionalcommits.org/):
 
 - `feat:` Nova funcionalidade
-- `fix:` CorreÃ§Ã£o de bug
-- `docs:` DocumentaÃ§Ã£o
-- `refactor:` RefatoraÃ§Ã£o
+- `fix:` Correção de bug
+- `docs:` Documentação
+- `refactor:` Refatoração
 - `test:` Testes
-- `chore:` ManutenÃ§Ã£o
+- `chore:` Manutenção
 
 ---
 
-## LicenÃ§a
+## Licença
 
 Projeto privado - Todos os direitos reservados.
 
@@ -379,8 +379,8 @@ Projeto privado - Todos os direitos reservados.
 
 ## Contato
 
-Para mais informaÃ§Ãµes sobre o projeto, entre em contato com a equipe de desenvolvimento.
+Para mais informações sobre o projeto, entre em contato com a equipe de desenvolvimento.
 
 ---
 
-Projeto adaptado da comunidade INEMA TDS - Marca Arckhe
+Projeto ARCKHÉ
